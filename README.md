@@ -23,6 +23,8 @@ maps recognized and generated phonemes to Quake 4 animation frames. viseme is th
 final exported file, read by quake 4 at startup
 
 
+[Watch the lip-sync GUI demonstration](testing_gui.mp4)
+
 ![Phonems Demo page 2](docs/phonemsdemo_2004_02_page2.png)
 
 ![Phonems Demo page 3](docs/phonemsdemo_2004_02_page3.png)
