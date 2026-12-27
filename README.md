@@ -1,3 +1,7 @@
+# Annosoft Lipsync Revival
+
+This project aims to revive the Annosoft Lipsync abandonware so modders of games that used this technology can use it again. In my case, this supports the development of the Quake 4: The Awakening Complete Edition mod.
+
 ![Lightwave Morph Mixer](4.0/lightwave_morphmixer.jpg)
 # Annosoft Lipsync Revival
 
